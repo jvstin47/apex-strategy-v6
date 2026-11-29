@@ -85,6 +85,22 @@ cd backend && ./venv/bin/python scripts/benchmark_suite.py
 
 ---
 
+## 🏁 Featured Driver Telemetry: Lewis Hamilton (`#44` — Scuderia Ferrari)
+
+Career Formula 1 statistics *(as of November 2026)* powering our Ferrari pit-wall showcase ([Live Portfolio](https://jvstin47.github.io/apex-strategy-v6/)):
+
+| Metric | Stat | Notes |
+|---|---|---|
+| **World Championships** | **7** | `2008, 2014, 2015, 2017, 2018, 2019, 2020` *(Joint all-time record)* |
+| **Grand Prix Wins** | **106** | All-time F1 record *(including 2026 Spanish GP with Ferrari)* |
+| **Pole Positions** | **105** | All-time F1 record |
+| **Podium Finishes** | **209** | All-time F1 record |
+| **Career Points** | **5,285.5** | Across McLaren (`2007–2012`), Mercedes (`2013–2024`), & Ferrari (`2025–2026`) |
+| **Fastest Laps** | **70** | — |
+| **Race Entries / Starts** | **402 / 401** | — |
+
+---
+
 ## 📚 Documentation Index
 
 | Document | Purpose |
